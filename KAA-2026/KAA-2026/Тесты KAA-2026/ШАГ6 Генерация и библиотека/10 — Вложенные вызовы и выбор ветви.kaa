@@ -1,0 +1,8 @@
+integer function seven() { return 7; };
+main {
+    print pow(2, pow(2, 2));
+    print seven() + seven();
+    print 1 ? 0 ? 1/0 : 42 : 1/0;
+    print cmp('a', 'a') ? 1/0 : -010;
+    return 0;
+};

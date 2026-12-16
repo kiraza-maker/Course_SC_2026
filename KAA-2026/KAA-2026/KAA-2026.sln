@@ -1,0 +1,18 @@
+﻿Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.0.0.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{BC8A1FFA-BEE3-4634-8014-F334798102B3}") = "KAA-2026", "Compiler\KAA-2026.vcxproj", "{CFB7BCEC-D5A0-4593-B5FD-54FCB403637B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x86 = Debug|x86
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CFB7BCEC-D5A0-4593-B5FD-54FCB403637B}.Debug|x86.ActiveCfg = Debug|Win32
+		{CFB7BCEC-D5A0-4593-B5FD-54FCB403637B}.Debug|x86.Build.0 = Debug|Win32
+		{CFB7BCEC-D5A0-4593-B5FD-54FCB403637B}.Release|x86.ActiveCfg = Release|Win32
+		{CFB7BCEC-D5A0-4593-B5FD-54FCB403637B}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+EndGlobal

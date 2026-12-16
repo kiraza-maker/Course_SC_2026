@@ -1,0 +1,4 @@
+main {
+    print -010 * (5 - 2);
+    return 0;
+};

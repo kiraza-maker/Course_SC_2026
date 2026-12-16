@@ -1,0 +1,1 @@
+main { declare integer n; n = 'x'; return 0; };

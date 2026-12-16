@@ -1,0 +1,17 @@
+.vs/
+/Debug/
+/Release/
+/Compiler/Debug/
+/Compiler/Release/
+*.vcxproj.user
+*.log
+/log.txt
+/tree.txt
+/out.txt
+/program.js
+/KAA2026Lib.cjs
+/Тесты KAA-2026/**/tree.txt
+/Тесты KAA-2026/**/out.txt
+/Тесты KAA-2026/**/log.txt
+/Тесты KAA-2026/**/program.js
+/Тесты KAA-2026/**/KAA2026Lib.cjs

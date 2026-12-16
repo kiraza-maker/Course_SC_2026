@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>18.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{CFB7BCEC-D5A0-4593-B5FD-54FCB403637B}</ProjectGuid>
+    <RootNamespace>KAA2026</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <PropertyGroup>
+    <TargetName>KAA-2026</TargetName>
+    <OutDir>$(ProjectDir)..\$(Configuration)\</OutDir>
+    <IntDir>$(ProjectDir)$(Configuration)\</IntDir>
+    <LocalDebuggerWorkingDirectory>$(OutDir)</LocalDebuggerWorkingDirectory>
+    <LocalDebuggerCommandArguments>-in:control.kaa</LocalDebuggerCommandArguments>
+    <DebuggerFlavor>WindowsLocalDebugger</DebuggerFlavor>
+  </PropertyGroup>
+  <ItemDefinitionGroup>
+    <ClCompile>
+      <WarningLevel>Level4</WarningLevel>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp14</LanguageStandard>
+      <AdditionalOptions>/source-charset:.1251 /execution-charset:.1251 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <TargetMachine>MachineX86</TargetMachine>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="Out.cpp" />
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="Error.cpp" />
+    <ClCompile Include="FST.cpp" />
+    <ClCompile Include="Generator.cpp" />
+    <ClCompile Include="In.cpp" />
+    <ClCompile Include="IT.cpp" />
+    <ClCompile Include="LexAnalyzer.cpp" />
+    <ClCompile Include="LexFST.cpp" />
+    <ClCompile Include="Log.cpp" />
+    <ClCompile Include="LT.cpp" />
+    <ClCompile Include="Parm.cpp" />
+    <ClCompile Include="Semantic.cpp" />
+    <ClCompile Include="GRB.cpp" />
+    <ClCompile Include="Mfst.cpp" />
+    <ClCompile Include="PolishNotation.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Out.h" />
+    <ClInclude Include="Error.h" />
+    <ClInclude Include="FST.h" />
+    <ClInclude Include="Graphs.h" />
+    <ClInclude Include="Generator.h" />
+    <ClInclude Include="In.h" />
+    <ClInclude Include="IT.h" />
+    <ClInclude Include="LexAnalyzer.h" />
+    <ClInclude Include="LexFST.h" />
+    <ClInclude Include="Log.h" />
+    <ClInclude Include="LT.h" />
+    <ClInclude Include="Parm.h" />
+    <ClInclude Include="Platform.h" />
+    <ClInclude Include="Semantic.h" />
+    <ClInclude Include="GRB.h" />
+    <ClInclude Include="Mfst.h" />
+    <ClInclude Include="PolishNotation.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="KAA2026Lib.cjs" />
+    <None Include="..\control.kaa" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <Target Name="CopyKaaFiles" AfterTargets="Build">
+    <Copy SourceFiles="$(ProjectDir)KAA2026Lib.cjs;$(ProjectDir)..\control.kaa"
+          DestinationFolder="$(OutDir)" />
+  </Target>
+</Project>

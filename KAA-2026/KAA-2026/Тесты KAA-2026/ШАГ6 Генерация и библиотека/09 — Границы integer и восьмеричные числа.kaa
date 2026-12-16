@@ -1,0 +1,11 @@
+main {
+    print 2147483647;
+    print -2147483648;
+    print 017777777777;
+    print -020000000000;
+    print -1%3;
+    print 1%-3;
+    print pow(-2,31);
+    print pow(0,0);
+    return 0;
+};

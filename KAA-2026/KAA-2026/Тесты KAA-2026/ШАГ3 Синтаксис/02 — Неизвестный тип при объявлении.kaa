@@ -1,0 +1,1 @@
+main { declare float x; return 0; };

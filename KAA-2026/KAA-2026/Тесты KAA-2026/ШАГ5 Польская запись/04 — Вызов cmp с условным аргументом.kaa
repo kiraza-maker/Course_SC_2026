@@ -1,0 +1,4 @@
+main {
+    print cmp(1 ? 'ß' : 'Á','ß');
+    return 0;
+};

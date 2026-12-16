@@ -1,0 +1,4 @@
+main {
+    print pow(2, 3)*2-16 ? 7 : 010;
+    return 0;
+};

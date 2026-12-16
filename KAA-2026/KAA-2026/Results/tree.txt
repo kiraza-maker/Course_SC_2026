@@ -1,0 +1,1132 @@
+Шаг : Правило             Входная лента                 Стек
+0   : S->tH               tfi(){rl;};tfi(ti){ri*i;}...  S$
+1   : SAVESTATE: 1        tfi(){rl;};tfi(ti){ri*i;}...  S$
+2   :                     tfi(){rl;};tfi(ti){ri*i;}...  tH$
+3   :                     fi(){rl;};tfi(ti){ri*i;};...  H$
+4   : H->fIPB             fi(){rl;};tfi(ti){ri*i;};...  H$
+5   :                     fi(){rl;};tfi(ti){ri*i;};...  fIPB$
+6   :                     i(){rl;};tfi(ti){ri*i;};s...  IPB$
+7   : I->i                i(){rl;};tfi(ti){ri*i;};s...  IPB$
+8   :                     i(){rl;};tfi(ti){ri*i;};s...  iPB$
+9   :                     (){rl;};tfi(ti){ri*i;};sf...  PB$
+10  : P->(TIQ             (){rl;};tfi(ti){ri*i;};sf...  PB$
+11  : SAVESTATE: 2        (){rl;};tfi(ti){ri*i;};sf...  PB$
+12  :                     (){rl;};tfi(ti){ri*i;};sf...  (TIQB$
+13  :                     ){rl;};tfi(ti){ri*i;};sfi...  TIQB$
+14  : NS_NORULECHAIN      ){rl;};tfi(ti){ri*i;};sfi...  TIQB$
+15  : RESSTATE            (){rl;};tfi(ti){ri*i;};sf...  PB$
+16  : P->(R               (){rl;};tfi(ti){ri*i;};sf...  PB$
+17  :                     (){rl;};tfi(ti){ri*i;};sf...  (RB$
+18  :                     ){rl;};tfi(ti){ri*i;};sfi...  RB$
+19  : R->)                ){rl;};tfi(ti){ri*i;};sfi...  RB$
+20  :                     ){rl;};tfi(ti){ri*i;};sfi...  )B$
+21  :                     {rl;};tfi(ti){ri*i;};sfi(...  B$
+22  : B->{NFX             {rl;};tfi(ti){ri*i;};sfi(...  B$
+23  :                     {rl;};tfi(ti){ri*i;};sfi(...  {NFX$
+24  :                     rl;};tfi(ti){ri*i;};sfi(t...  NFX$
+25  : N->rEX              rl;};tfi(ti){ri*i;};sfi(t...  NFX$
+26  :                     rl;};tfi(ti){ri*i;};sfi(t...  rEXFX$
+27  :                     l;};tfi(ti){ri*i;};sfi(ti...  EXFX$
+28  : E->l                l;};tfi(ti){ri*i;};sfi(ti...  EXFX$
+29  :                     l;};tfi(ti){ri*i;};sfi(ti...  lXFX$
+30  :                     ;};tfi(ti){ri*i;};sfi(ti,...  XFX$
+31  : X->;                ;};tfi(ti){ri*i;};sfi(ti,...  XFX$
+32  :                     ;};tfi(ti){ri*i;};sfi(ti,...  ;FX$
+33  :                     };tfi(ti){ri*i;};sfi(ti,s...  FX$
+34  : F->}                };tfi(ti){ri*i;};sfi(ti,s...  FX$
+35  :                     };tfi(ti){ri*i;};sfi(ti,s...  }X$
+36  :                     ;tfi(ti){ri*i;};sfi(ti,si...  X$
+37  : X->;                ;tfi(ti){ri*i;};sfi(ti,si...  X$
+38  :                     ;tfi(ti){ri*i;};sfi(ti,si...  ;$
+39  :                     tfi(ti){ri*i;};sfi(ti,si)...  $
+40  : NS_NORULECHAIN      tfi(ti){ri*i;};sfi(ti,si)...  $
+41  : RESSTATE            tfi(){rl;};tfi(ti){ri*i;}...  S$
+42  : S->tHS              tfi(){rl;};tfi(ti){ri*i;}...  S$
+43  :                     tfi(){rl;};tfi(ti){ri*i;}...  tHS$
+44  :                     fi(){rl;};tfi(ti){ri*i;};...  HS$
+45  : H->fIPB             fi(){rl;};tfi(ti){ri*i;};...  HS$
+46  :                     fi(){rl;};tfi(ti){ri*i;};...  fIPBS$
+47  :                     i(){rl;};tfi(ti){ri*i;};s...  IPBS$
+48  : I->i                i(){rl;};tfi(ti){ri*i;};s...  IPBS$
+49  :                     i(){rl;};tfi(ti){ri*i;};s...  iPBS$
+50  :                     (){rl;};tfi(ti){ri*i;};sf...  PBS$
+51  : P->(TIQ             (){rl;};tfi(ti){ri*i;};sf...  PBS$
+52  : SAVESTATE: 1        (){rl;};tfi(ti){ri*i;};sf...  PBS$
+53  :                     (){rl;};tfi(ti){ri*i;};sf...  (TIQBS$
+54  :                     ){rl;};tfi(ti){ri*i;};sfi...  TIQBS$
+55  : NS_NORULECHAIN      ){rl;};tfi(ti){ri*i;};sfi...  TIQBS$
+56  : RESSTATE            (){rl;};tfi(ti){ri*i;};sf...  PBS$
+57  : P->(R               (){rl;};tfi(ti){ri*i;};sf...  PBS$
+58  :                     (){rl;};tfi(ti){ri*i;};sf...  (RBS$
+59  :                     ){rl;};tfi(ti){ri*i;};sfi...  RBS$
+60  : R->)                ){rl;};tfi(ti){ri*i;};sfi...  RBS$
+61  :                     ){rl;};tfi(ti){ri*i;};sfi...  )BS$
+62  :                     {rl;};tfi(ti){ri*i;};sfi(...  BS$
+63  : B->{NFX             {rl;};tfi(ti){ri*i;};sfi(...  BS$
+64  :                     {rl;};tfi(ti){ri*i;};sfi(...  {NFXS$
+65  :                     rl;};tfi(ti){ri*i;};sfi(t...  NFXS$
+66  : N->rEX              rl;};tfi(ti){ri*i;};sfi(t...  NFXS$
+67  :                     rl;};tfi(ti){ri*i;};sfi(t...  rEXFXS$
+68  :                     l;};tfi(ti){ri*i;};sfi(ti...  EXFXS$
+69  : E->l                l;};tfi(ti){ri*i;};sfi(ti...  EXFXS$
+70  :                     l;};tfi(ti){ri*i;};sfi(ti...  lXFXS$
+71  :                     ;};tfi(ti){ri*i;};sfi(ti,...  XFXS$
+72  : X->;                ;};tfi(ti){ri*i;};sfi(ti,...  XFXS$
+73  :                     ;};tfi(ti){ri*i;};sfi(ti,...  ;FXS$
+74  :                     };tfi(ti){ri*i;};sfi(ti,s...  FXS$
+75  : F->}                };tfi(ti){ri*i;};sfi(ti,s...  FXS$
+76  :                     };tfi(ti){ri*i;};sfi(ti,s...  }XS$
+77  :                     ;tfi(ti){ri*i;};sfi(ti,si...  XS$
+78  : X->;                ;tfi(ti){ri*i;};sfi(ti,si...  XS$
+79  :                     ;tfi(ti){ri*i;};sfi(ti,si...  ;S$
+80  :                     tfi(ti){ri*i;};sfi(ti,si)...  S$
+81  : S->tH               tfi(ti){ri*i;};sfi(ti,si)...  S$
+82  : SAVESTATE: 1        tfi(ti){ri*i;};sfi(ti,si)...  S$
+83  :                     tfi(ti){ri*i;};sfi(ti,si)...  tH$
+84  :                     fi(ti){ri*i;};sfi(ti,si){...  H$
+85  : H->fIPB             fi(ti){ri*i;};sfi(ti,si){...  H$
+86  :                     fi(ti){ri*i;};sfi(ti,si){...  fIPB$
+87  :                     i(ti){ri*i;};sfi(ti,si){r...  IPB$
+88  : I->i                i(ti){ri*i;};sfi(ti,si){r...  IPB$
+89  :                     i(ti){ri*i;};sfi(ti,si){r...  iPB$
+90  :                     (ti){ri*i;};sfi(ti,si){ri...  PB$
+91  : P->(TIQ             (ti){ri*i;};sfi(ti,si){ri...  PB$
+92  : SAVESTATE: 2        (ti){ri*i;};sfi(ti,si){ri...  PB$
+93  :                     (ti){ri*i;};sfi(ti,si){ri...  (TIQB$
+94  :                     ti){ri*i;};sfi(ti,si){ri?...  TIQB$
+95  : T->t                ti){ri*i;};sfi(ti,si){ri?...  TIQB$
+96  :                     ti){ri*i;};sfi(ti,si){ri?...  tIQB$
+97  :                     i){ri*i;};sfi(ti,si){ri?i...  IQB$
+98  : I->i                i){ri*i;};sfi(ti,si){ri?i...  IQB$
+99  :                     i){ri*i;};sfi(ti,si){ri?i...  iQB$
+100 :                     ){ri*i;};sfi(ti,si){ri?i:...  QB$
+101 : Q->)                ){ri*i;};sfi(ti,si){ri?i:...  QB$
+102 :                     ){ri*i;};sfi(ti,si){ri?i:...  )B$
+103 :                     {ri*i;};sfi(ti,si){ri?i:c...  B$
+104 : B->{NFX             {ri*i;};sfi(ti,si){ri?i:c...  B$
+105 :                     {ri*i;};sfi(ti,si){ri?i:c...  {NFX$
+106 :                     ri*i;};sfi(ti,si){ri?i:c;...  NFX$
+107 : N->rEX              ri*i;};sfi(ti,si){ri?i:c;...  NFX$
+108 :                     ri*i;};sfi(ti,si){ri?i:c;...  rEXFX$
+109 :                     i*i;};sfi(ti,si){ri?i:c;}...  EXFX$
+110 : E->iG               i*i;};sfi(ti,si){ri?i:c;}...  EXFX$
+111 :                     i*i;};sfi(ti,si){ri?i:c;}...  iGXFX$
+112 :                     *i;};sfi(ti,si){ri?i:c;};...  GXFX$
+113 : G->*E               *i;};sfi(ti,si){ri?i:c;};...  GXFX$
+114 :                     *i;};sfi(ti,si){ri?i:c;};...  *EXFX$
+115 :                     i;};sfi(ti,si){ri?i:c;};m...  EXFX$
+116 : E->i                i;};sfi(ti,si){ri?i:c;};m...  EXFX$
+117 :                     i;};sfi(ti,si){ri?i:c;};m...  iXFX$
+118 :                     ;};sfi(ti,si){ri?i:c;};m{...  XFX$
+119 : X->;                ;};sfi(ti,si){ri?i:c;};m{...  XFX$
+120 :                     ;};sfi(ti,si){ri?i:c;};m{...  ;FX$
+121 :                     };sfi(ti,si){ri?i:c;};m{d...  FX$
+122 : F->}                };sfi(ti,si){ri?i:c;};m{d...  FX$
+123 :                     };sfi(ti,si){ri?i:c;};m{d...  }X$
+124 :                     ;sfi(ti,si){ri?i:c;};m{dt...  X$
+125 : X->;                ;sfi(ti,si){ri?i:c;};m{dt...  X$
+126 :                     ;sfi(ti,si){ri?i:c;};m{dt...  ;$
+127 :                     sfi(ti,si){ri?i:c;};m{dti...  $
+128 : NS_NORULECHAIN      sfi(ti,si){ri?i:c;};m{dti...  $
+129 : RESSTATE            (ti){ri*i;};sfi(ti,si){ri...  PB$
+130 : P->(R               (ti){ri*i;};sfi(ti,si){ri...  PB$
+131 :                     (ti){ri*i;};sfi(ti,si){ri...  (RB$
+132 :                     ti){ri*i;};sfi(ti,si){ri?...  RB$
+133 : NS_NORULECHAIN      ti){ri*i;};sfi(ti,si){ri?...  RB$
+134 : RESSTATE            tfi(ti){ri*i;};sfi(ti,si)...  S$
+135 : S->tHS              tfi(ti){ri*i;};sfi(ti,si)...  S$
+136 :                     tfi(ti){ri*i;};sfi(ti,si)...  tHS$
+137 :                     fi(ti){ri*i;};sfi(ti,si){...  HS$
+138 : H->fIPB             fi(ti){ri*i;};sfi(ti,si){...  HS$
+139 :                     fi(ti){ri*i;};sfi(ti,si){...  fIPBS$
+140 :                     i(ti){ri*i;};sfi(ti,si){r...  IPBS$
+141 : I->i                i(ti){ri*i;};sfi(ti,si){r...  IPBS$
+142 :                     i(ti){ri*i;};sfi(ti,si){r...  iPBS$
+143 :                     (ti){ri*i;};sfi(ti,si){ri...  PBS$
+144 : P->(TIQ             (ti){ri*i;};sfi(ti,si){ri...  PBS$
+145 : SAVESTATE: 1        (ti){ri*i;};sfi(ti,si){ri...  PBS$
+146 :                     (ti){ri*i;};sfi(ti,si){ri...  (TIQBS$
+147 :                     ti){ri*i;};sfi(ti,si){ri?...  TIQBS$
+148 : T->t                ti){ri*i;};sfi(ti,si){ri?...  TIQBS$
+149 :                     ti){ri*i;};sfi(ti,si){ri?...  tIQBS$
+150 :                     i){ri*i;};sfi(ti,si){ri?i...  IQBS$
+151 : I->i                i){ri*i;};sfi(ti,si){ri?i...  IQBS$
+152 :                     i){ri*i;};sfi(ti,si){ri?i...  iQBS$
+153 :                     ){ri*i;};sfi(ti,si){ri?i:...  QBS$
+154 : Q->)                ){ri*i;};sfi(ti,si){ri?i:...  QBS$
+155 :                     ){ri*i;};sfi(ti,si){ri?i:...  )BS$
+156 :                     {ri*i;};sfi(ti,si){ri?i:c...  BS$
+157 : B->{NFX             {ri*i;};sfi(ti,si){ri?i:c...  BS$
+158 :                     {ri*i;};sfi(ti,si){ri?i:c...  {NFXS$
+159 :                     ri*i;};sfi(ti,si){ri?i:c;...  NFXS$
+160 : N->rEX              ri*i;};sfi(ti,si){ri?i:c;...  NFXS$
+161 :                     ri*i;};sfi(ti,si){ri?i:c;...  rEXFXS$
+162 :                     i*i;};sfi(ti,si){ri?i:c;}...  EXFXS$
+163 : E->iG               i*i;};sfi(ti,si){ri?i:c;}...  EXFXS$
+164 :                     i*i;};sfi(ti,si){ri?i:c;}...  iGXFXS$
+165 :                     *i;};sfi(ti,si){ri?i:c;};...  GXFXS$
+166 : G->*E               *i;};sfi(ti,si){ri?i:c;};...  GXFXS$
+167 :                     *i;};sfi(ti,si){ri?i:c;};...  *EXFXS$
+168 :                     i;};sfi(ti,si){ri?i:c;};m...  EXFXS$
+169 : E->i                i;};sfi(ti,si){ri?i:c;};m...  EXFXS$
+170 :                     i;};sfi(ti,si){ri?i:c;};m...  iXFXS$
+171 :                     ;};sfi(ti,si){ri?i:c;};m{...  XFXS$
+172 : X->;                ;};sfi(ti,si){ri?i:c;};m{...  XFXS$
+173 :                     ;};sfi(ti,si){ri?i:c;};m{...  ;FXS$
+174 :                     };sfi(ti,si){ri?i:c;};m{d...  FXS$
+175 : F->}                };sfi(ti,si){ri?i:c;};m{d...  FXS$
+176 :                     };sfi(ti,si){ri?i:c;};m{d...  }XS$
+177 :                     ;sfi(ti,si){ri?i:c;};m{dt...  XS$
+178 : X->;                ;sfi(ti,si){ri?i:c;};m{dt...  XS$
+179 :                     ;sfi(ti,si){ri?i:c;};m{dt...  ;S$
+180 :                     sfi(ti,si){ri?i:c;};m{dti...  S$
+181 : S->sH               sfi(ti,si){ri?i:c;};m{dti...  S$
+182 : SAVESTATE: 2        sfi(ti,si){ri?i:c;};m{dti...  S$
+183 :                     sfi(ti,si){ri?i:c;};m{dti...  sH$
+184 :                     fi(ti,si){ri?i:c;};m{dti;...  H$
+185 : H->fIPB             fi(ti,si){ri?i:c;};m{dti;...  H$
+186 :                     fi(ti,si){ri?i:c;};m{dti;...  fIPB$
+187 :                     i(ti,si){ri?i:c;};m{dti;d...  IPB$
+188 : I->i                i(ti,si){ri?i:c;};m{dti;d...  IPB$
+189 :                     i(ti,si){ri?i:c;};m{dti;d...  iPB$
+190 :                     (ti,si){ri?i:c;};m{dti;dt...  PB$
+191 : P->(TIQ             (ti,si){ri?i:c;};m{dti;dt...  PB$
+192 : SAVESTATE: 3        (ti,si){ri?i:c;};m{dti;dt...  PB$
+193 :                     (ti,si){ri?i:c;};m{dti;dt...  (TIQB$
+194 :                     ti,si){ri?i:c;};m{dti;dti...  TIQB$
+195 : T->t                ti,si){ri?i:c;};m{dti;dti...  TIQB$
+196 :                     ti,si){ri?i:c;};m{dti;dti...  tIQB$
+197 :                     i,si){ri?i:c;};m{dti;dti;...  IQB$
+198 : I->i                i,si){ri?i:c;};m{dti;dti;...  IQB$
+199 :                     i,si){ri?i:c;};m{dti;dti;...  iQB$
+200 :                     ,si){ri?i:c;};m{dti;dti;d...  QB$
+201 : Q->,TIQ             ,si){ri?i:c;};m{dti;dti;d...  QB$
+202 :                     ,si){ri?i:c;};m{dti;dti;d...  ,TIQB$
+203 :                     si){ri?i:c;};m{dti;dti;ds...  TIQB$
+204 : T->s                si){ri?i:c;};m{dti;dti;ds...  TIQB$
+205 :                     si){ri?i:c;};m{dti;dti;ds...  sIQB$
+206 :                     i){ri?i:c;};m{dti;dti;dsi...  IQB$
+207 : I->i                i){ri?i:c;};m{dti;dti;dsi...  IQB$
+208 :                     i){ri?i:c;};m{dti;dti;dsi...  iQB$
+209 :                     ){ri?i:c;};m{dti;dti;dsi;...  QB$
+210 : Q->)                ){ri?i:c;};m{dti;dti;dsi;...  QB$
+211 :                     ){ri?i:c;};m{dti;dti;dsi;...  )B$
+212 :                     {ri?i:c;};m{dti;dti;dsi;d...  B$
+213 : B->{NFX             {ri?i:c;};m{dti;dti;dsi;d...  B$
+214 :                     {ri?i:c;};m{dti;dti;dsi;d...  {NFX$
+215 :                     ri?i:c;};m{dti;dti;dsi;ds...  NFX$
+216 : N->rEX              ri?i:c;};m{dti;dti;dsi;ds...  NFX$
+217 :                     ri?i:c;};m{dti;dti;dsi;ds...  rEXFX$
+218 :                     i?i:c;};m{dti;dti;dsi;dsi...  EXFX$
+219 : E->iG               i?i:c;};m{dti;dti;dsi;dsi...  EXFX$
+220 :                     i?i:c;};m{dti;dti;dsi;dsi...  iGXFX$
+221 :                     ?i:c;};m{dti;dti;dsi;dsi;...  GXFX$
+222 : G->?EKE             ?i:c;};m{dti;dti;dsi;dsi;...  GXFX$
+223 :                     ?i:c;};m{dti;dti;dsi;dsi;...  ?EKEXFX$
+224 :                     i:c;};m{dti;dti;dsi;dsi;d...  EKEXFX$
+225 : E->i                i:c;};m{dti;dti;dsi;dsi;d...  EKEXFX$
+226 :                     i:c;};m{dti;dti;dsi;dsi;d...  iKEXFX$
+227 :                     :c;};m{dti;dti;dsi;dsi;ds...  KEXFX$
+228 : K->:                :c;};m{dti;dti;dsi;dsi;ds...  KEXFX$
+229 :                     :c;};m{dti;dti;dsi;dsi;ds...  :EXFX$
+230 :                     c;};m{dti;dti;dsi;dsi;dsi...  EXFX$
+231 : E->c                c;};m{dti;dti;dsi;dsi;dsi...  EXFX$
+232 :                     c;};m{dti;dti;dsi;dsi;dsi...  cXFX$
+233 :                     ;};m{dti;dti;dsi;dsi;dsi;...  XFX$
+234 : X->;                ;};m{dti;dti;dsi;dsi;dsi;...  XFX$
+235 :                     ;};m{dti;dti;dsi;dsi;dsi;...  ;FX$
+236 :                     };m{dti;dti;dsi;dsi;dsi;w...  FX$
+237 : F->}                };m{dti;dti;dsi;dsi;dsi;w...  FX$
+238 :                     };m{dti;dti;dsi;dsi;dsi;w...  }X$
+239 :                     ;m{dti;dti;dsi;dsi;dsi;wi...  X$
+240 : X->;                ;m{dti;dti;dsi;dsi;dsi;wi...  X$
+241 :                     ;m{dti;dti;dsi;dsi;dsi;wi...  ;$
+242 :                     m{dti;dti;dsi;dsi;dsi;wi;...  $
+243 : NS_NORULECHAIN      m{dti;dti;dsi;dsi;dsi;wi;...  $
+244 : RESSTATE            (ti,si){ri?i:c;};m{dti;dt...  PB$
+245 : P->(R               (ti,si){ri?i:c;};m{dti;dt...  PB$
+246 :                     (ti,si){ri?i:c;};m{dti;dt...  (RB$
+247 :                     ti,si){ri?i:c;};m{dti;dti...  RB$
+248 : NS_NORULECHAIN      ti,si){ri?i:c;};m{dti;dti...  RB$
+249 : RESSTATE            sfi(ti,si){ri?i:c;};m{dti...  S$
+250 : S->sHS              sfi(ti,si){ri?i:c;};m{dti...  S$
+251 :                     sfi(ti,si){ri?i:c;};m{dti...  sHS$
+252 :                     fi(ti,si){ri?i:c;};m{dti;...  HS$
+253 : H->fIPB             fi(ti,si){ri?i:c;};m{dti;...  HS$
+254 :                     fi(ti,si){ri?i:c;};m{dti;...  fIPBS$
+255 :                     i(ti,si){ri?i:c;};m{dti;d...  IPBS$
+256 : I->i                i(ti,si){ri?i:c;};m{dti;d...  IPBS$
+257 :                     i(ti,si){ri?i:c;};m{dti;d...  iPBS$
+258 :                     (ti,si){ri?i:c;};m{dti;dt...  PBS$
+259 : P->(TIQ             (ti,si){ri?i:c;};m{dti;dt...  PBS$
+260 : SAVESTATE: 2        (ti,si){ri?i:c;};m{dti;dt...  PBS$
+261 :                     (ti,si){ri?i:c;};m{dti;dt...  (TIQBS$
+262 :                     ti,si){ri?i:c;};m{dti;dti...  TIQBS$
+263 : T->t                ti,si){ri?i:c;};m{dti;dti...  TIQBS$
+264 :                     ti,si){ri?i:c;};m{dti;dti...  tIQBS$
+265 :                     i,si){ri?i:c;};m{dti;dti;...  IQBS$
+266 : I->i                i,si){ri?i:c;};m{dti;dti;...  IQBS$
+267 :                     i,si){ri?i:c;};m{dti;dti;...  iQBS$
+268 :                     ,si){ri?i:c;};m{dti;dti;d...  QBS$
+269 : Q->,TIQ             ,si){ri?i:c;};m{dti;dti;d...  QBS$
+270 :                     ,si){ri?i:c;};m{dti;dti;d...  ,TIQBS$
+271 :                     si){ri?i:c;};m{dti;dti;ds...  TIQBS$
+272 : T->s                si){ri?i:c;};m{dti;dti;ds...  TIQBS$
+273 :                     si){ri?i:c;};m{dti;dti;ds...  sIQBS$
+274 :                     i){ri?i:c;};m{dti;dti;dsi...  IQBS$
+275 : I->i                i){ri?i:c;};m{dti;dti;dsi...  IQBS$
+276 :                     i){ri?i:c;};m{dti;dti;dsi...  iQBS$
+277 :                     ){ri?i:c;};m{dti;dti;dsi;...  QBS$
+278 : Q->)                ){ri?i:c;};m{dti;dti;dsi;...  QBS$
+279 :                     ){ri?i:c;};m{dti;dti;dsi;...  )BS$
+280 :                     {ri?i:c;};m{dti;dti;dsi;d...  BS$
+281 : B->{NFX             {ri?i:c;};m{dti;dti;dsi;d...  BS$
+282 :                     {ri?i:c;};m{dti;dti;dsi;d...  {NFXS$
+283 :                     ri?i:c;};m{dti;dti;dsi;ds...  NFXS$
+284 : N->rEX              ri?i:c;};m{dti;dti;dsi;ds...  NFXS$
+285 :                     ri?i:c;};m{dti;dti;dsi;ds...  rEXFXS$
+286 :                     i?i:c;};m{dti;dti;dsi;dsi...  EXFXS$
+287 : E->iG               i?i:c;};m{dti;dti;dsi;dsi...  EXFXS$
+288 :                     i?i:c;};m{dti;dti;dsi;dsi...  iGXFXS$
+289 :                     ?i:c;};m{dti;dti;dsi;dsi;...  GXFXS$
+290 : G->?EKE             ?i:c;};m{dti;dti;dsi;dsi;...  GXFXS$
+291 :                     ?i:c;};m{dti;dti;dsi;dsi;...  ?EKEXFXS$
+292 :                     i:c;};m{dti;dti;dsi;dsi;d...  EKEXFXS$
+293 : E->i                i:c;};m{dti;dti;dsi;dsi;d...  EKEXFXS$
+294 :                     i:c;};m{dti;dti;dsi;dsi;d...  iKEXFXS$
+295 :                     :c;};m{dti;dti;dsi;dsi;ds...  KEXFXS$
+296 : K->:                :c;};m{dti;dti;dsi;dsi;ds...  KEXFXS$
+297 :                     :c;};m{dti;dti;dsi;dsi;ds...  :EXFXS$
+298 :                     c;};m{dti;dti;dsi;dsi;dsi...  EXFXS$
+299 : E->c                c;};m{dti;dti;dsi;dsi;dsi...  EXFXS$
+300 :                     c;};m{dti;dti;dsi;dsi;dsi...  cXFXS$
+301 :                     ;};m{dti;dti;dsi;dsi;dsi;...  XFXS$
+302 : X->;                ;};m{dti;dti;dsi;dsi;dsi;...  XFXS$
+303 :                     ;};m{dti;dti;dsi;dsi;dsi;...  ;FXS$
+304 :                     };m{dti;dti;dsi;dsi;dsi;w...  FXS$
+305 : F->}                };m{dti;dti;dsi;dsi;dsi;w...  FXS$
+306 :                     };m{dti;dti;dsi;dsi;dsi;w...  }XS$
+307 :                     ;m{dti;dti;dsi;dsi;dsi;wi...  XS$
+308 : X->;                ;m{dti;dti;dsi;dsi;dsi;wi...  XS$
+309 :                     ;m{dti;dti;dsi;dsi;dsi;wi...  ;S$
+310 :                     m{dti;dti;dsi;dsi;dsi;wi;...  S$
+311 : S->mB               m{dti;dti;dsi;dsi;dsi;wi;...  S$
+312 : SAVESTATE: 3        m{dti;dti;dsi;dsi;dsi;wi;...  S$
+313 :                     m{dti;dti;dsi;dsi;dsi;wi;...  mB$
+314 :                     {dti;dti;dsi;dsi;dsi;wi;w...  B$
+315 : B->{NFX             {dti;dti;dsi;dsi;dsi;wi;w...  B$
+316 :                     {dti;dti;dsi;dsi;dsi;wi;w...  {NFX$
+317 :                     dti;dti;dsi;dsi;dsi;wi;wi...  NFX$
+318 : N->dTIXN            dti;dti;dsi;dsi;dsi;wi;wi...  NFX$
+319 :                     dti;dti;dsi;dsi;dsi;wi;wi...  dTIXNFX$
+320 :                     ti;dti;dsi;dsi;dsi;wi;wi;...  TIXNFX$
+321 : T->t                ti;dti;dsi;dsi;dsi;wi;wi;...  TIXNFX$
+322 :                     ti;dti;dsi;dsi;dsi;wi;wi;...  tIXNFX$
+323 :                     i;dti;dsi;dsi;dsi;wi;wi;w...  IXNFX$
+324 : I->i                i;dti;dsi;dsi;dsi;wi;wi;w...  IXNFX$
+325 :                     i;dti;dsi;dsi;dsi;wi;wi;w...  iXNFX$
+326 :                     ;dti;dsi;dsi;dsi;wi;wi;wi...  XNFX$
+327 : X->;                ;dti;dsi;dsi;dsi;wi;wi;wi...  XNFX$
+328 :                     ;dti;dsi;dsi;dsi;wi;wi;wi...  ;NFX$
+329 :                     dti;dsi;dsi;dsi;wi;wi;wi;...  NFX$
+330 : N->dTIXN            dti;dsi;dsi;dsi;wi;wi;wi;...  NFX$
+331 :                     dti;dsi;dsi;dsi;wi;wi;wi;...  dTIXNFX$
+332 :                     ti;dsi;dsi;dsi;wi;wi;wi;i...  TIXNFX$
+333 : T->t                ti;dsi;dsi;dsi;wi;wi;wi;i...  TIXNFX$
+334 :                     ti;dsi;dsi;dsi;wi;wi;wi;i...  tIXNFX$
+335 :                     i;dsi;dsi;dsi;wi;wi;wi;i=...  IXNFX$
+336 : I->i                i;dsi;dsi;dsi;wi;wi;wi;i=...  IXNFX$
+337 :                     i;dsi;dsi;dsi;wi;wi;wi;i=...  iXNFX$
+338 :                     ;dsi;dsi;dsi;wi;wi;wi;i=i...  XNFX$
+339 : X->;                ;dsi;dsi;dsi;wi;wi;wi;i=i...  XNFX$
+340 :                     ;dsi;dsi;dsi;wi;wi;wi;i=i...  ;NFX$
+341 :                     dsi;dsi;dsi;wi;wi;wi;i=i+...  NFX$
+342 : N->dTIXN            dsi;dsi;dsi;wi;wi;wi;i=i+...  NFX$
+343 :                     dsi;dsi;dsi;wi;wi;wi;i=i+...  dTIXNFX$
+344 :                     si;dsi;dsi;wi;wi;wi;i=i+l...  TIXNFX$
+345 : T->s                si;dsi;dsi;wi;wi;wi;i=i+l...  TIXNFX$
+346 :                     si;dsi;dsi;wi;wi;wi;i=i+l...  sIXNFX$
+347 :                     i;dsi;dsi;wi;wi;wi;i=i+l;...  IXNFX$
+348 : I->i                i;dsi;dsi;wi;wi;wi;i=i+l;...  IXNFX$
+349 :                     i;dsi;dsi;wi;wi;wi;i=i+l;...  iXNFX$
+350 :                     ;dsi;dsi;wi;wi;wi;i=i+l;p...  XNFX$
+351 : X->;                ;dsi;dsi;wi;wi;wi;i=i+l;p...  XNFX$
+352 :                     ;dsi;dsi;wi;wi;wi;i=i+l;p...  ;NFX$
+353 :                     dsi;dsi;wi;wi;wi;i=i+l;pi...  NFX$
+354 : N->dTIXN            dsi;dsi;wi;wi;wi;i=i+l;pi...  NFX$
+355 :                     dsi;dsi;wi;wi;wi;i=i+l;pi...  dTIXNFX$
+356 :                     si;dsi;wi;wi;wi;i=i+l;pi;...  TIXNFX$
+357 : T->s                si;dsi;wi;wi;wi;i=i+l;pi;...  TIXNFX$
+358 :                     si;dsi;wi;wi;wi;i=i+l;pi;...  sIXNFX$
+359 :                     i;dsi;wi;wi;wi;i=i+l;pi;p...  IXNFX$
+360 : I->i                i;dsi;wi;wi;wi;i=i+l;pi;p...  IXNFX$
+361 :                     i;dsi;wi;wi;wi;i=i+l;pi;p...  iXNFX$
+362 :                     ;dsi;wi;wi;wi;i=i+l;pi;pi...  XNFX$
+363 : X->;                ;dsi;wi;wi;wi;i=i+l;pi;pi...  XNFX$
+364 :                     ;dsi;wi;wi;wi;i=i+l;pi;pi...  ;NFX$
+365 :                     dsi;wi;wi;wi;i=i+l;pi;pi-...  NFX$
+366 : N->dTIXN            dsi;wi;wi;wi;i=i+l;pi;pi-...  NFX$
+367 :                     dsi;wi;wi;wi;i=i+l;pi;pi-...  dTIXNFX$
+368 :                     si;wi;wi;wi;i=i+l;pi;pi-l...  TIXNFX$
+369 : T->s                si;wi;wi;wi;i=i+l;pi;pi-l...  TIXNFX$
+370 :                     si;wi;wi;wi;i=i+l;pi;pi-l...  sIXNFX$
+371 :                     i;wi;wi;wi;i=i+l;pi;pi-l;...  IXNFX$
+372 : I->i                i;wi;wi;wi;i=i+l;pi;pi-l;...  IXNFX$
+373 :                     i;wi;wi;wi;i=i+l;pi;pi-l;...  iXNFX$
+374 :                     ;wi;wi;wi;i=i+l;pi;pi-l;p...  XNFX$
+375 : X->;                ;wi;wi;wi;i=i+l;pi;pi-l;p...  XNFX$
+376 :                     ;wi;wi;wi;i=i+l;pi;pi-l;p...  ;NFX$
+377 :                     wi;wi;wi;i=i+l;pi;pi-l;pl...  NFX$
+378 : N->wIXN             wi;wi;wi;i=i+l;pi;pi-l;pl...  NFX$
+379 :                     wi;wi;wi;i=i+l;pi;pi-l;pl...  wIXNFX$
+380 :                     i;wi;wi;i=i+l;pi;pi-l;pl+...  IXNFX$
+381 : I->i                i;wi;wi;i=i+l;pi;pi-l;pl+...  IXNFX$
+382 :                     i;wi;wi;i=i+l;pi;pi-l;pl+...  iXNFX$
+383 :                     ;wi;wi;i=i+l;pi;pi-l;pl+l...  XNFX$
+384 : X->;                ;wi;wi;i=i+l;pi;pi-l;pl+l...  XNFX$
+385 :                     ;wi;wi;i=i+l;pi;pi-l;pl+l...  ;NFX$
+386 :                     wi;wi;i=i+l;pi;pi-l;pl+l*...  NFX$
+387 : N->wIXN             wi;wi;i=i+l;pi;pi-l;pl+l*...  NFX$
+388 :                     wi;wi;i=i+l;pi;pi-l;pl+l*...  wIXNFX$
+389 :                     i;wi;i=i+l;pi;pi-l;pl+l*l...  IXNFX$
+390 : I->i                i;wi;i=i+l;pi;pi-l;pl+l*l...  IXNFX$
+391 :                     i;wi;i=i+l;pi;pi-l;pl+l*l...  iXNFX$
+392 :                     ;wi;i=i+l;pi;pi-l;pl+l*l;...  XNFX$
+393 : X->;                ;wi;i=i+l;pi;pi-l;pl+l*l;...  XNFX$
+394 :                     ;wi;i=i+l;pi;pi-l;pl+l*l;...  ;NFX$
+395 :                     wi;i=i+l;pi;pi-l;pl+l*l;p...  NFX$
+396 : N->wIXN             wi;i=i+l;pi;pi-l;pl+l*l;p...  NFX$
+397 :                     wi;i=i+l;pi;pi-l;pl+l*l;p...  wIXNFX$
+398 :                     i;i=i+l;pi;pi-l;pl+l*l;p(...  IXNFX$
+399 : I->i                i;i=i+l;pi;pi-l;pl+l*l;p(...  IXNFX$
+400 :                     i;i=i+l;pi;pi-l;pl+l*l;p(...  iXNFX$
+401 :                     ;i=i+l;pi;pi-l;pl+l*l;p(l...  XNFX$
+402 : X->;                ;i=i+l;pi;pi-l;pl+l*l;p(l...  XNFX$
+403 :                     ;i=i+l;pi;pi-l;pl+l*l;p(l...  ;NFX$
+404 :                     i=i+l;pi;pi-l;pl+l*l;p(l+...  NFX$
+405 : N->iDEXN            i=i+l;pi;pi-l;pl+l*l;p(l+...  NFX$
+406 :                     i=i+l;pi;pi-l;pl+l*l;p(l+...  iDEXNFX$
+407 :                     =i+l;pi;pi-l;pl+l*l;p(l+l...  DEXNFX$
+408 : D->=                =i+l;pi;pi-l;pl+l*l;p(l+l...  DEXNFX$
+409 :                     =i+l;pi;pi-l;pl+l*l;p(l+l...  =EXNFX$
+410 :                     i+l;pi;pi-l;pl+l*l;p(l+l)...  EXNFX$
+411 : E->iG               i+l;pi;pi-l;pl+l*l;p(l+l)...  EXNFX$
+412 :                     i+l;pi;pi-l;pl+l*l;p(l+l)...  iGXNFX$
+413 :                     +l;pi;pi-l;pl+l*l;p(l+l)*...  GXNFX$
+414 : G->+E               +l;pi;pi-l;pl+l*l;p(l+l)*...  GXNFX$
+415 :                     +l;pi;pi-l;pl+l*l;p(l+l)*...  +EXNFX$
+416 :                     l;pi;pi-l;pl+l*l;p(l+l)*l...  EXNFX$
+417 : E->l                l;pi;pi-l;pl+l*l;p(l+l)*l...  EXNFX$
+418 :                     l;pi;pi-l;pl+l*l;p(l+l)*l...  lXNFX$
+419 :                     ;pi;pi-l;pl+l*l;p(l+l)*l;...  XNFX$
+420 : X->;                ;pi;pi-l;pl+l*l;p(l+l)*l;...  XNFX$
+421 :                     ;pi;pi-l;pl+l*l;p(l+l)*l;...  ;NFX$
+422 :                     pi;pi-l;pl+l*l;p(l+l)*l;p...  NFX$
+423 : N->pEXN             pi;pi-l;pl+l*l;p(l+l)*l;p...  NFX$
+424 :                     pi;pi-l;pl+l*l;p(l+l)*l;p...  pEXNFX$
+425 :                     i;pi-l;pl+l*l;p(l+l)*l;p-...  EXNFX$
+426 : E->i                i;pi-l;pl+l*l;p(l+l)*l;p-...  EXNFX$
+427 :                     i;pi-l;pl+l*l;p(l+l)*l;p-...  iXNFX$
+428 :                     ;pi-l;pl+l*l;p(l+l)*l;p-l...  XNFX$
+429 : X->;                ;pi-l;pl+l*l;p(l+l)*l;p-l...  XNFX$
+430 :                     ;pi-l;pl+l*l;p(l+l)*l;p-l...  ;NFX$
+431 :                     pi-l;pl+l*l;p(l+l)*l;p-l/...  NFX$
+432 : N->pEXN             pi-l;pl+l*l;p(l+l)*l;p-l/...  NFX$
+433 :                     pi-l;pl+l*l;p(l+l)*l;p-l/...  pEXNFX$
+434 :                     i-l;pl+l*l;p(l+l)*l;p-l/l...  EXNFX$
+435 : E->iG               i-l;pl+l*l;p(l+l)*l;p-l/l...  EXNFX$
+436 :                     i-l;pl+l*l;p(l+l)*l;p-l/l...  iGXNFX$
+437 :                     -l;pl+l*l;p(l+l)*l;p-l/l;...  GXNFX$
+438 : G->-E               -l;pl+l*l;p(l+l)*l;p-l/l;...  GXNFX$
+439 :                     -l;pl+l*l;p(l+l)*l;p-l/l;...  -EXNFX$
+440 :                     l;pl+l*l;p(l+l)*l;p-l/l;p...  EXNFX$
+441 : E->l                l;pl+l*l;p(l+l)*l;p-l/l;p...  EXNFX$
+442 :                     l;pl+l*l;p(l+l)*l;p-l/l;p...  lXNFX$
+443 :                     ;pl+l*l;p(l+l)*l;p-l/l;p-...  XNFX$
+444 : X->;                ;pl+l*l;p(l+l)*l;p-l/l;p-...  XNFX$
+445 :                     ;pl+l*l;p(l+l)*l;p-l/l;p-...  ;NFX$
+446 :                     pl+l*l;p(l+l)*l;p-l/l;p-l...  NFX$
+447 : N->pEXN             pl+l*l;p(l+l)*l;p-l/l;p-l...  NFX$
+448 :                     pl+l*l;p(l+l)*l;p-l/l;p-l...  pEXNFX$
+449 :                     l+l*l;p(l+l)*l;p-l/l;p-l%...  EXNFX$
+450 : E->lG               l+l*l;p(l+l)*l;p-l/l;p-l%...  EXNFX$
+451 :                     l+l*l;p(l+l)*l;p-l/l;p-l%...  lGXNFX$
+452 :                     +l*l;p(l+l)*l;p-l/l;p-l%l...  GXNFX$
+453 : G->+E               +l*l;p(l+l)*l;p-l/l;p-l%l...  GXNFX$
+454 :                     +l*l;p(l+l)*l;p-l/l;p-l%l...  +EXNFX$
+455 :                     l*l;p(l+l)*l;p-l/l;p-l%l;...  EXNFX$
+456 : E->lG               l*l;p(l+l)*l;p-l/l;p-l%l;...  EXNFX$
+457 :                     l*l;p(l+l)*l;p-l/l;p-l%l;...  lGXNFX$
+458 :                     *l;p(l+l)*l;p-l/l;p-l%l;p...  GXNFX$
+459 : G->*E               *l;p(l+l)*l;p-l/l;p-l%l;p...  GXNFX$
+460 :                     *l;p(l+l)*l;p-l/l;p-l%l;p...  *EXNFX$
+461 :                     l;p(l+l)*l;p-l/l;p-l%l;pl...  EXNFX$
+462 : E->l                l;p(l+l)*l;p-l/l;p-l%l;pl...  EXNFX$
+463 :                     l;p(l+l)*l;p-l/l;p-l%l;pl...  lXNFX$
+464 :                     ;p(l+l)*l;p-l/l;p-l%l;pl+...  XNFX$
+465 : X->;                ;p(l+l)*l;p-l/l;p-l%l;pl+...  XNFX$
+466 :                     ;p(l+l)*l;p-l/l;p-l%l;pl+...  ;NFX$
+467 :                     p(l+l)*l;p-l/l;p-l%l;pl+l...  NFX$
+468 : N->pEXN             p(l+l)*l;p-l/l;p-l%l;pl+l...  NFX$
+469 :                     p(l+l)*l;p-l/l;p-l%l;pl+l...  pEXNFX$
+470 :                     (l+l)*l;p-l/l;p-l%l;pl+l;...  EXNFX$
+471 : E->(ERG             (l+l)*l;p-l/l;p-l%l;pl+l;...  EXNFX$
+472 :                     (l+l)*l;p-l/l;p-l%l;pl+l;...  (ERGXNFX$
+473 :                     l+l)*l;p-l/l;p-l%l;pl+l;p...  ERGXNFX$
+474 : E->lG               l+l)*l;p-l/l;p-l%l;pl+l;p...  ERGXNFX$
+475 :                     l+l)*l;p-l/l;p-l%l;pl+l;p...  lGRGXNFX$
+476 :                     +l)*l;p-l/l;p-l%l;pl+l;p-...  GRGXNFX$
+477 : G->+E               +l)*l;p-l/l;p-l%l;pl+l;p-...  GRGXNFX$
+478 :                     +l)*l;p-l/l;p-l%l;pl+l;p-...  +ERGXNFX$
+479 :                     l)*l;p-l/l;p-l%l;pl+l;p-l...  ERGXNFX$
+480 : E->l                l)*l;p-l/l;p-l%l;pl+l;p-l...  ERGXNFX$
+481 :                     l)*l;p-l/l;p-l%l;pl+l;p-l...  lRGXNFX$
+482 :                     )*l;p-l/l;p-l%l;pl+l;p-l;...  RGXNFX$
+483 : R->)                )*l;p-l/l;p-l%l;pl+l;p-l;...  RGXNFX$
+484 :                     )*l;p-l/l;p-l%l;pl+l;p-l;...  )GXNFX$
+485 :                     *l;p-l/l;p-l%l;pl+l;p-l;p...  GXNFX$
+486 : G->*E               *l;p-l/l;p-l%l;pl+l;p-l;p...  GXNFX$
+487 :                     *l;p-l/l;p-l%l;pl+l;p-l;p...  *EXNFX$
+488 :                     l;p-l/l;p-l%l;pl+l;p-l;p-...  EXNFX$
+489 : E->l                l;p-l/l;p-l%l;pl+l;p-l;p-...  EXNFX$
+490 :                     l;p-l/l;p-l%l;pl+l;p-l;p-...  lXNFX$
+491 :                     ;p-l/l;p-l%l;pl+l;p-l;p-l...  XNFX$
+492 : X->;                ;p-l/l;p-l%l;pl+l;p-l;p-l...  XNFX$
+493 :                     ;p-l/l;p-l%l;pl+l;p-l;p-l...  ;NFX$
+494 :                     p-l/l;p-l%l;pl+l;p-l;p-l;...  NFX$
+495 : N->pEXN             p-l/l;p-l%l;pl+l;p-l;p-l;...  NFX$
+496 :                     p-l/l;p-l%l;pl+l;p-l;p-l;...  pEXNFX$
+497 :                     -l/l;p-l%l;pl+l;p-l;p-l;i...  EXNFX$
+498 : E->-LG              -l/l;p-l%l;pl+l;p-l;p-l;i...  EXNFX$
+499 :                     -l/l;p-l%l;pl+l;p-l;p-l;i...  -LGXNFX$
+500 :                     l/l;p-l%l;pl+l;p-l;p-l;i=...  LGXNFX$
+501 : L->l                l/l;p-l%l;pl+l;p-l;p-l;i=...  LGXNFX$
+502 :                     l/l;p-l%l;pl+l;p-l;p-l;i=...  lGXNFX$
+503 :                     /l;p-l%l;pl+l;p-l;p-l;i=i...  GXNFX$
+504 : G->/E               /l;p-l%l;pl+l;p-l;p-l;i=i...  GXNFX$
+505 :                     /l;p-l%l;pl+l;p-l;p-l;i=i...  /EXNFX$
+506 :                     l;p-l%l;pl+l;p-l;p-l;i=i(...  EXNFX$
+507 : E->l                l;p-l%l;pl+l;p-l;p-l;i=i(...  EXNFX$
+508 :                     l;p-l%l;pl+l;p-l;p-l;i=i(...  lXNFX$
+509 :                     ;p-l%l;pl+l;p-l;p-l;i=i(l...  XNFX$
+510 : X->;                ;p-l%l;pl+l;p-l;p-l;i=i(l...  XNFX$
+511 :                     ;p-l%l;pl+l;p-l;p-l;i=i(l...  ;NFX$
+512 :                     p-l%l;pl+l;p-l;p-l;i=i(l,...  NFX$
+513 : N->pEXN             p-l%l;pl+l;p-l;p-l;i=i(l,...  NFX$
+514 :                     p-l%l;pl+l;p-l;p-l;i=i(l,...  pEXNFX$
+515 :                     -l%l;pl+l;p-l;p-l;i=i(l,i...  EXNFX$
+516 : E->-LG              -l%l;pl+l;p-l;p-l;i=i(l,i...  EXNFX$
+517 :                     -l%l;pl+l;p-l;p-l;i=i(l,i...  -LGXNFX$
+518 :                     l%l;pl+l;p-l;p-l;i=i(l,i)...  LGXNFX$
+519 : L->l                l%l;pl+l;p-l;p-l;i=i(l,i)...  LGXNFX$
+520 :                     l%l;pl+l;p-l;p-l;i=i(l,i)...  lGXNFX$
+521 :                     %l;pl+l;p-l;p-l;i=i(l,i);...  GXNFX$
+522 : G->%E               %l;pl+l;p-l;p-l;i=i(l,i);...  GXNFX$
+523 :                     %l;pl+l;p-l;p-l;i=i(l,i);...  %EXNFX$
+524 :                     l;pl+l;p-l;p-l;i=i(l,i);p...  EXNFX$
+525 : E->l                l;pl+l;p-l;p-l;i=i(l,i);p...  EXNFX$
+526 :                     l;pl+l;p-l;p-l;i=i(l,i);p...  lXNFX$
+527 :                     ;pl+l;p-l;p-l;i=i(l,i);pi...  XNFX$
+528 : X->;                ;pl+l;p-l;p-l;i=i(l,i);pi...  XNFX$
+529 :                     ;pl+l;p-l;p-l;i=i(l,i);pi...  ;NFX$
+530 :                     pl+l;p-l;p-l;i=i(l,i);pi;...  NFX$
+531 : N->pEXN             pl+l;p-l;p-l;i=i(l,i);pi;...  NFX$
+532 :                     pl+l;p-l;p-l;i=i(l,i);pi;...  pEXNFX$
+533 :                     l+l;p-l;p-l;i=i(l,i);pi;p...  EXNFX$
+534 : E->lG               l+l;p-l;p-l;i=i(l,i);pi;p...  EXNFX$
+535 :                     l+l;p-l;p-l;i=i(l,i);pi;p...  lGXNFX$
+536 :                     +l;p-l;p-l;i=i(l,i);pi;pi...  GXNFX$
+537 : G->+E               +l;p-l;p-l;i=i(l,i);pi;pi...  GXNFX$
+538 :                     +l;p-l;p-l;i=i(l,i);pi;pi...  +EXNFX$
+539 :                     l;p-l;p-l;i=i(l,i);pi;pi(...  EXNFX$
+540 : E->l                l;p-l;p-l;i=i(l,i);pi;pi(...  EXNFX$
+541 :                     l;p-l;p-l;i=i(l,i);pi;pi(...  lXNFX$
+542 :                     ;p-l;p-l;i=i(l,i);pi;pi(l...  XNFX$
+543 : X->;                ;p-l;p-l;i=i(l,i);pi;pi(l...  XNFX$
+544 :                     ;p-l;p-l;i=i(l,i);pi;pi(l...  ;NFX$
+545 :                     p-l;p-l;i=i(l,i);pi;pi(l,...  NFX$
+546 : N->pEXN             p-l;p-l;i=i(l,i);pi;pi(l,...  NFX$
+547 :                     p-l;p-l;i=i(l,i);pi;pi(l,...  pEXNFX$
+548 :                     -l;p-l;i=i(l,i);pi;pi(l,i...  EXNFX$
+549 : E->-L               -l;p-l;i=i(l,i);pi;pi(l,i...  EXNFX$
+550 :                     -l;p-l;i=i(l,i);pi;pi(l,i...  -LXNFX$
+551 :                     l;p-l;i=i(l,i);pi;pi(l,i)...  LXNFX$
+552 : L->l                l;p-l;i=i(l,i);pi;pi(l,i)...  LXNFX$
+553 :                     l;p-l;i=i(l,i);pi;pi(l,i)...  lXNFX$
+554 :                     ;p-l;i=i(l,i);pi;pi(l,i);...  XNFX$
+555 : X->;                ;p-l;i=i(l,i);pi;pi(l,i);...  XNFX$
+556 :                     ;p-l;i=i(l,i);pi;pi(l,i);...  ;NFX$
+557 :                     p-l;i=i(l,i);pi;pi(l,i);p...  NFX$
+558 : N->pEXN             p-l;i=i(l,i);pi;pi(l,i);p...  NFX$
+559 :                     p-l;i=i(l,i);pi;pi(l,i);p...  pEXNFX$
+560 :                     -l;i=i(l,i);pi;pi(l,i);pi...  EXNFX$
+561 : E->-L               -l;i=i(l,i);pi;pi(l,i);pi...  EXNFX$
+562 :                     -l;i=i(l,i);pi;pi(l,i);pi...  -LXNFX$
+563 :                     l;i=i(l,i);pi;pi(l,i);pi(...  LXNFX$
+564 : L->l                l;i=i(l,i);pi;pi(l,i);pi(...  LXNFX$
+565 :                     l;i=i(l,i);pi;pi(l,i);pi(...  lXNFX$
+566 :                     ;i=i(l,i);pi;pi(l,i);pi(c...  XNFX$
+567 : X->;                ;i=i(l,i);pi;pi(l,i);pi(c...  XNFX$
+568 :                     ;i=i(l,i);pi;pi(l,i);pi(c...  ;NFX$
+569 :                     i=i(l,i);pi;pi(l,i);pi(c,...  NFX$
+570 : N->iDEXN            i=i(l,i);pi;pi(l,i);pi(c,...  NFX$
+571 :                     i=i(l,i);pi;pi(l,i);pi(c,...  iDEXNFX$
+572 :                     =i(l,i);pi;pi(l,i);pi(c,c...  DEXNFX$
+573 : D->=                =i(l,i);pi;pi(l,i);pi(c,c...  DEXNFX$
+574 :                     =i(l,i);pi;pi(l,i);pi(c,c...  =EXNFX$
+575 :                     i(l,i);pi;pi(l,i);pi(c,c)...  EXNFX$
+576 : E->iC               i(l,i);pi;pi(l,i);pi(c,c)...  EXNFX$
+577 :                     i(l,i);pi;pi(l,i);pi(c,c)...  iCXNFX$
+578 :                     (l,i);pi;pi(l,i);pi(c,c);...  CXNFX$
+579 : C->(R               (l,i);pi;pi(l,i);pi(c,c);...  CXNFX$
+580 : SAVESTATE: 4        (l,i);pi;pi(l,i);pi(c,c);...  CXNFX$
+581 :                     (l,i);pi;pi(l,i);pi(c,c);...  (RXNFX$
+582 :                     l,i);pi;pi(l,i);pi(c,c);p...  RXNFX$
+583 : NS_NORULECHAIN      l,i);pi;pi(l,i);pi(c,c);p...  RXNFX$
+584 : RESSTATE            (l,i);pi;pi(l,i);pi(c,c);...  CXNFX$
+585 : C->(EJ              (l,i);pi;pi(l,i);pi(c,c);...  CXNFX$
+586 :                     (l,i);pi;pi(l,i);pi(c,c);...  (EJXNFX$
+587 :                     l,i);pi;pi(l,i);pi(c,c);p...  EJXNFX$
+588 : E->l                l,i);pi;pi(l,i);pi(c,c);p...  EJXNFX$
+589 :                     l,i);pi;pi(l,i);pi(c,c);p...  lJXNFX$
+590 :                     ,i);pi;pi(l,i);pi(c,c);pi...  JXNFX$
+591 : J->,EJ              ,i);pi;pi(l,i);pi(c,c);pi...  JXNFX$
+592 :                     ,i);pi;pi(l,i);pi(c,c);pi...  ,EJXNFX$
+593 :                     i);pi;pi(l,i);pi(c,c);pi(...  EJXNFX$
+594 : E->i                i);pi;pi(l,i);pi(c,c);pi(...  EJXNFX$
+595 :                     i);pi;pi(l,i);pi(c,c);pi(...  iJXNFX$
+596 :                     );pi;pi(l,i);pi(c,c);pi(i...  JXNFX$
+597 : J->)                );pi;pi(l,i);pi(c,c);pi(i...  JXNFX$
+598 :                     );pi;pi(l,i);pi(c,c);pi(i...  )XNFX$
+599 :                     ;pi;pi(l,i);pi(c,c);pi(i,...  XNFX$
+600 : X->;                ;pi;pi(l,i);pi(c,c);pi(i,...  XNFX$
+601 :                     ;pi;pi(l,i);pi(c,c);pi(i,...  ;NFX$
+602 :                     pi;pi(l,i);pi(c,c);pi(i,i...  NFX$
+603 : N->pEXN             pi;pi(l,i);pi(c,c);pi(i,i...  NFX$
+604 :                     pi;pi(l,i);pi(c,c);pi(i,i...  pEXNFX$
+605 :                     i;pi(l,i);pi(c,c);pi(i,i)...  EXNFX$
+606 : E->i                i;pi(l,i);pi(c,c);pi(i,i)...  EXNFX$
+607 :                     i;pi(l,i);pi(c,c);pi(i,i)...  iXNFX$
+608 :                     ;pi(l,i);pi(c,c);pi(i,i);...  XNFX$
+609 : X->;                ;pi(l,i);pi(c,c);pi(i,i);...  XNFX$
+610 :                     ;pi(l,i);pi(c,c);pi(i,i);...  ;NFX$
+611 :                     pi(l,i);pi(c,c);pi(i,i);p...  NFX$
+612 : N->pEXN             pi(l,i);pi(c,c);pi(i,i);p...  NFX$
+613 :                     pi(l,i);pi(c,c);pi(i,i);p...  pEXNFX$
+614 :                     i(l,i);pi(c,c);pi(i,i);pi...  EXNFX$
+615 : E->iC               i(l,i);pi(c,c);pi(i,i);pi...  EXNFX$
+616 :                     i(l,i);pi(c,c);pi(i,i);pi...  iCXNFX$
+617 :                     (l,i);pi(c,c);pi(i,i);pi(...  CXNFX$
+618 : C->(R               (l,i);pi(c,c);pi(i,i);pi(...  CXNFX$
+619 : SAVESTATE: 4        (l,i);pi(c,c);pi(i,i);pi(...  CXNFX$
+620 :                     (l,i);pi(c,c);pi(i,i);pi(...  (RXNFX$
+621 :                     l,i);pi(c,c);pi(i,i);pi(c...  RXNFX$
+622 : NS_NORULECHAIN      l,i);pi(c,c);pi(i,i);pi(c...  RXNFX$
+623 : RESSTATE            (l,i);pi(c,c);pi(i,i);pi(...  CXNFX$
+624 : C->(EJ              (l,i);pi(c,c);pi(i,i);pi(...  CXNFX$
+625 :                     (l,i);pi(c,c);pi(i,i);pi(...  (EJXNFX$
+626 :                     l,i);pi(c,c);pi(i,i);pi(c...  EJXNFX$
+627 : E->l                l,i);pi(c,c);pi(i,i);pi(c...  EJXNFX$
+628 :                     l,i);pi(c,c);pi(i,i);pi(c...  lJXNFX$
+629 :                     ,i);pi(c,c);pi(i,i);pi(c,...  JXNFX$
+630 : J->,EJ              ,i);pi(c,c);pi(i,i);pi(c,...  JXNFX$
+631 :                     ,i);pi(c,c);pi(i,i);pi(c,...  ,EJXNFX$
+632 :                     i);pi(c,c);pi(i,i);pi(c,i...  EJXNFX$
+633 : E->i                i);pi(c,c);pi(i,i);pi(c,i...  EJXNFX$
+634 :                     i);pi(c,c);pi(i,i);pi(c,i...  iJXNFX$
+635 :                     );pi(c,c);pi(i,i);pi(c,i)...  JXNFX$
+636 : J->)                );pi(c,c);pi(i,i);pi(c,i)...  JXNFX$
+637 :                     );pi(c,c);pi(i,i);pi(c,i)...  )XNFX$
+638 :                     ;pi(c,c);pi(i,i);pi(c,i);...  XNFX$
+639 : X->;                ;pi(c,c);pi(i,i);pi(c,i);...  XNFX$
+640 :                     ;pi(c,c);pi(i,i);pi(c,i);...  ;NFX$
+641 :                     pi(c,c);pi(i,i);pi(c,i);p...  NFX$
+642 : N->pEXN             pi(c,c);pi(i,i);pi(c,i);p...  NFX$
+643 :                     pi(c,c);pi(i,i);pi(c,i);p...  pEXNFX$
+644 :                     i(c,c);pi(i,i);pi(c,i);pi...  EXNFX$
+645 : E->iC               i(c,c);pi(i,i);pi(c,i);pi...  EXNFX$
+646 :                     i(c,c);pi(i,i);pi(c,i);pi...  iCXNFX$
+647 :                     (c,c);pi(i,i);pi(c,i);pi(...  CXNFX$
+648 : C->(R               (c,c);pi(i,i);pi(c,i);pi(...  CXNFX$
+649 : SAVESTATE: 4        (c,c);pi(i,i);pi(c,i);pi(...  CXNFX$
+650 :                     (c,c);pi(i,i);pi(c,i);pi(...  (RXNFX$
+651 :                     c,c);pi(i,i);pi(c,i);pi(l...  RXNFX$
+652 : NS_NORULECHAIN      c,c);pi(i,i);pi(c,i);pi(l...  RXNFX$
+653 : RESSTATE            (c,c);pi(i,i);pi(c,i);pi(...  CXNFX$
+654 : C->(EJ              (c,c);pi(i,i);pi(c,i);pi(...  CXNFX$
+655 :                     (c,c);pi(i,i);pi(c,i);pi(...  (EJXNFX$
+656 :                     c,c);pi(i,i);pi(c,i);pi(l...  EJXNFX$
+657 : E->c                c,c);pi(i,i);pi(c,i);pi(l...  EJXNFX$
+658 :                     c,c);pi(i,i);pi(c,i);pi(l...  cJXNFX$
+659 :                     ,c);pi(i,i);pi(c,i);pi(l)...  JXNFX$
+660 : J->,EJ              ,c);pi(i,i);pi(c,i);pi(l)...  JXNFX$
+661 :                     ,c);pi(i,i);pi(c,i);pi(l)...  ,EJXNFX$
+662 :                     c);pi(i,i);pi(c,i);pi(l)+...  EJXNFX$
+663 : E->c                c);pi(i,i);pi(c,i);pi(l)+...  EJXNFX$
+664 :                     c);pi(i,i);pi(c,i);pi(l)+...  cJXNFX$
+665 :                     );pi(i,i);pi(c,i);pi(l)+i...  JXNFX$
+666 : J->)                );pi(i,i);pi(c,i);pi(l)+i...  JXNFX$
+667 :                     );pi(i,i);pi(c,i);pi(l)+i...  )XNFX$
+668 :                     ;pi(i,i);pi(c,i);pi(l)+i(...  XNFX$
+669 : X->;                ;pi(i,i);pi(c,i);pi(l)+i(...  XNFX$
+670 :                     ;pi(i,i);pi(c,i);pi(l)+i(...  ;NFX$
+671 :                     pi(i,i);pi(c,i);pi(l)+i(l...  NFX$
+672 : N->pEXN             pi(i,i);pi(c,i);pi(l)+i(l...  NFX$
+673 :                     pi(i,i);pi(c,i);pi(l)+i(l...  pEXNFX$
+674 :                     i(i,i);pi(c,i);pi(l)+i(l,...  EXNFX$
+675 : E->iC               i(i,i);pi(c,i);pi(l)+i(l,...  EXNFX$
+676 :                     i(i,i);pi(c,i);pi(l)+i(l,...  iCXNFX$
+677 :                     (i,i);pi(c,i);pi(l)+i(l,l...  CXNFX$
+678 : C->(R               (i,i);pi(c,i);pi(l)+i(l,l...  CXNFX$
+679 : SAVESTATE: 4        (i,i);pi(c,i);pi(l)+i(l,l...  CXNFX$
+680 :                     (i,i);pi(c,i);pi(l)+i(l,l...  (RXNFX$
+681 :                     i,i);pi(c,i);pi(l)+i(l,l)...  RXNFX$
+682 : NS_NORULECHAIN      i,i);pi(c,i);pi(l)+i(l,l)...  RXNFX$
+683 : RESSTATE            (i,i);pi(c,i);pi(l)+i(l,l...  CXNFX$
+684 : C->(EJ              (i,i);pi(c,i);pi(l)+i(l,l...  CXNFX$
+685 :                     (i,i);pi(c,i);pi(l)+i(l,l...  (EJXNFX$
+686 :                     i,i);pi(c,i);pi(l)+i(l,l)...  EJXNFX$
+687 : E->i                i,i);pi(c,i);pi(l)+i(l,l)...  EJXNFX$
+688 :                     i,i);pi(c,i);pi(l)+i(l,l)...  iJXNFX$
+689 :                     ,i);pi(c,i);pi(l)+i(l,l);...  JXNFX$
+690 : J->,EJ              ,i);pi(c,i);pi(l)+i(l,l);...  JXNFX$
+691 :                     ,i);pi(c,i);pi(l)+i(l,l);...  ,EJXNFX$
+692 :                     i);pi(c,i);pi(l)+i(l,l);p...  EJXNFX$
+693 : E->i                i);pi(c,i);pi(l)+i(l,l);p...  EJXNFX$
+694 :                     i);pi(c,i);pi(l)+i(l,l);p...  iJXNFX$
+695 :                     );pi(c,i);pi(l)+i(l,l);pl...  JXNFX$
+696 : J->)                );pi(c,i);pi(l)+i(l,l);pl...  JXNFX$
+697 :                     );pi(c,i);pi(l)+i(l,l);pl...  )XNFX$
+698 :                     ;pi(c,i);pi(l)+i(l,l);pl?...  XNFX$
+699 : X->;                ;pi(c,i);pi(l)+i(l,l);pl?...  XNFX$
+700 :                     ;pi(c,i);pi(l)+i(l,l);pl?...  ;NFX$
+701 :                     pi(c,i);pi(l)+i(l,l);pl?l...  NFX$
+702 : N->pEXN             pi(c,i);pi(l)+i(l,l);pl?l...  NFX$
+703 :                     pi(c,i);pi(l)+i(l,l);pl?l...  pEXNFX$
+704 :                     i(c,i);pi(l)+i(l,l);pl?l/...  EXNFX$
+705 : E->iC               i(c,i);pi(l)+i(l,l);pl?l/...  EXNFX$
+706 :                     i(c,i);pi(l)+i(l,l);pl?l/...  iCXNFX$
+707 :                     (c,i);pi(l)+i(l,l);pl?l/l...  CXNFX$
+708 : C->(R               (c,i);pi(l)+i(l,l);pl?l/l...  CXNFX$
+709 : SAVESTATE: 4        (c,i);pi(l)+i(l,l);pl?l/l...  CXNFX$
+710 :                     (c,i);pi(l)+i(l,l);pl?l/l...  (RXNFX$
+711 :                     c,i);pi(l)+i(l,l);pl?l/l:...  RXNFX$
+712 : NS_NORULECHAIN      c,i);pi(l)+i(l,l);pl?l/l:...  RXNFX$
+713 : RESSTATE            (c,i);pi(l)+i(l,l);pl?l/l...  CXNFX$
+714 : C->(EJ              (c,i);pi(l)+i(l,l);pl?l/l...  CXNFX$
+715 :                     (c,i);pi(l)+i(l,l);pl?l/l...  (EJXNFX$
+716 :                     c,i);pi(l)+i(l,l);pl?l/l:...  EJXNFX$
+717 : E->c                c,i);pi(l)+i(l,l);pl?l/l:...  EJXNFX$
+718 :                     c,i);pi(l)+i(l,l);pl?l/l:...  cJXNFX$
+719 :                     ,i);pi(l)+i(l,l);pl?l/l:l...  JXNFX$
+720 : J->,EJ              ,i);pi(l)+i(l,l);pl?l/l:l...  JXNFX$
+721 :                     ,i);pi(l)+i(l,l);pl?l/l:l...  ,EJXNFX$
+722 :                     i);pi(l)+i(l,l);pl?l/l:l;...  EJXNFX$
+723 : E->i                i);pi(l)+i(l,l);pl?l/l:l;...  EJXNFX$
+724 :                     i);pi(l)+i(l,l);pl?l/l:l;...  iJXNFX$
+725 :                     );pi(l)+i(l,l);pl?l/l:l;p...  JXNFX$
+726 : J->)                );pi(l)+i(l,l);pl?l/l:l;p...  JXNFX$
+727 :                     );pi(l)+i(l,l);pl?l/l:l;p...  )XNFX$
+728 :                     ;pi(l)+i(l,l);pl?l/l:l;pl...  XNFX$
+729 : X->;                ;pi(l)+i(l,l);pl?l/l:l;pl...  XNFX$
+730 :                     ;pi(l)+i(l,l);pl?l/l:l;pl...  ;NFX$
+731 :                     pi(l)+i(l,l);pl?l/l:l;pl?...  NFX$
+732 : N->pEXN             pi(l)+i(l,l);pl?l/l:l;pl?...  NFX$
+733 :                     pi(l)+i(l,l);pl?l/l:l;pl?...  pEXNFX$
+734 :                     i(l)+i(l,l);pl?l/l:l;pl?l...  EXNFX$
+735 : E->iCG              i(l)+i(l,l);pl?l/l:l;pl?l...  EXNFX$
+736 :                     i(l)+i(l,l);pl?l/l:l;pl?l...  iCGXNFX$
+737 :                     (l)+i(l,l);pl?l/l:l;pl?l:...  CGXNFX$
+738 : C->(R               (l)+i(l,l);pl?l/l:l;pl?l:...  CGXNFX$
+739 : SAVESTATE: 4        (l)+i(l,l);pl?l/l:l;pl?l:...  CGXNFX$
+740 :                     (l)+i(l,l);pl?l/l:l;pl?l:...  (RGXNFX$
+741 :                     l)+i(l,l);pl?l/l:l;pl?l:l...  RGXNFX$
+742 : NS_NORULECHAIN      l)+i(l,l);pl?l/l:l;pl?l:l...  RGXNFX$
+743 : RESSTATE            (l)+i(l,l);pl?l/l:l;pl?l:...  CGXNFX$
+744 : C->(EJ              (l)+i(l,l);pl?l/l:l;pl?l:...  CGXNFX$
+745 :                     (l)+i(l,l);pl?l/l:l;pl?l:...  (EJGXNFX$
+746 :                     l)+i(l,l);pl?l/l:l;pl?l:l...  EJGXNFX$
+747 : E->l                l)+i(l,l);pl?l/l:l;pl?l:l...  EJGXNFX$
+748 :                     l)+i(l,l);pl?l/l:l;pl?l:l...  lJGXNFX$
+749 :                     )+i(l,l);pl?l/l:l;pl?l:l/...  JGXNFX$
+750 : J->)                )+i(l,l);pl?l/l:l;pl?l:l/...  JGXNFX$
+751 :                     )+i(l,l);pl?l/l:l;pl?l:l/...  )GXNFX$
+752 :                     +i(l,l);pl?l/l:l;pl?l:l/l...  GXNFX$
+753 : G->+E               +i(l,l);pl?l/l:l;pl?l:l/l...  GXNFX$
+754 :                     +i(l,l);pl?l/l:l;pl?l:l/l...  +EXNFX$
+755 :                     i(l,l);pl?l/l:l;pl?l:l/l;...  EXNFX$
+756 : E->iC               i(l,l);pl?l/l:l;pl?l:l/l;...  EXNFX$
+757 :                     i(l,l);pl?l/l:l;pl?l:l/l;...  iCXNFX$
+758 :                     (l,l);pl?l/l:l;pl?l:l/l;p...  CXNFX$
+759 : C->(R               (l,l);pl?l/l:l;pl?l:l/l;p...  CXNFX$
+760 : SAVESTATE: 4        (l,l);pl?l/l:l;pl?l:l/l;p...  CXNFX$
+761 :                     (l,l);pl?l/l:l;pl?l:l/l;p...  (RXNFX$
+762 :                     l,l);pl?l/l:l;pl?l:l/l;pl...  RXNFX$
+763 : NS_NORULECHAIN      l,l);pl?l/l:l;pl?l:l/l;pl...  RXNFX$
+764 : RESSTATE            (l,l);pl?l/l:l;pl?l:l/l;p...  CXNFX$
+765 : C->(EJ              (l,l);pl?l/l:l;pl?l:l/l;p...  CXNFX$
+766 :                     (l,l);pl?l/l:l;pl?l:l/l;p...  (EJXNFX$
+767 :                     l,l);pl?l/l:l;pl?l:l/l;pl...  EJXNFX$
+768 : E->l                l,l);pl?l/l:l;pl?l:l/l;pl...  EJXNFX$
+769 :                     l,l);pl?l/l:l;pl?l:l/l;pl...  lJXNFX$
+770 :                     ,l);pl?l/l:l;pl?l:l/l;pl?...  JXNFX$
+771 : J->,EJ              ,l);pl?l/l:l;pl?l:l/l;pl?...  JXNFX$
+772 :                     ,l);pl?l/l:l;pl?l:l/l;pl?...  ,EJXNFX$
+773 :                     l);pl?l/l:l;pl?l:l/l;pl?l...  EJXNFX$
+774 : E->l                l);pl?l/l:l;pl?l:l/l;pl?l...  EJXNFX$
+775 :                     l);pl?l/l:l;pl?l:l/l;pl?l...  lJXNFX$
+776 :                     );pl?l/l:l;pl?l:l/l;pl?l:...  JXNFX$
+777 : J->)                );pl?l/l:l;pl?l:l/l;pl?l:...  JXNFX$
+778 :                     );pl?l/l:l;pl?l:l/l;pl?l:...  )XNFX$
+779 :                     ;pl?l/l:l;pl?l:l/l;pl?l:l...  XNFX$
+780 : X->;                ;pl?l/l:l;pl?l:l/l;pl?l:l...  XNFX$
+781 :                     ;pl?l/l:l;pl?l:l/l;pl?l:l...  ;NFX$
+782 :                     pl?l/l:l;pl?l:l/l;pl?l:l?...  NFX$
+783 : N->pEXN             pl?l/l:l;pl?l:l/l;pl?l:l?...  NFX$
+784 :                     pl?l/l:l;pl?l:l/l;pl?l:l?...  pEXNFX$
+785 :                     l?l/l:l;pl?l:l/l;pl?l:l?l...  EXNFX$
+786 : E->lG               l?l/l:l;pl?l:l/l;pl?l:l?l...  EXNFX$
+787 :                     l?l/l:l;pl?l:l/l;pl?l:l?l...  lGXNFX$
+788 :                     ?l/l:l;pl?l:l/l;pl?l:l?l:...  GXNFX$
+789 : G->?EKE             ?l/l:l;pl?l:l/l;pl?l:l?l:...  GXNFX$
+790 :                     ?l/l:l;pl?l:l/l;pl?l:l?l:...  ?EKEXNFX$
+791 :                     l/l:l;pl?l:l/l;pl?l:l?l:l...  EKEXNFX$
+792 : E->lG               l/l:l;pl?l:l/l;pl?l:l?l:l...  EKEXNFX$
+793 :                     l/l:l;pl?l:l/l;pl?l:l?l:l...  lGKEXNFX$
+794 :                     /l:l;pl?l:l/l;pl?l:l?l:l;...  GKEXNFX$
+795 : G->/E               /l:l;pl?l:l/l;pl?l:l?l:l;...  GKEXNFX$
+796 :                     /l:l;pl?l:l/l;pl?l:l?l:l;...  /EKEXNFX$
+797 :                     l:l;pl?l:l/l;pl?l:l?l:l;p...  EKEXNFX$
+798 : E->l                l:l;pl?l:l/l;pl?l:l?l:l;p...  EKEXNFX$
+799 :                     l:l;pl?l:l/l;pl?l:l?l:l;p...  lKEXNFX$
+800 :                     :l;pl?l:l/l;pl?l:l?l:l;pi...  KEXNFX$
+801 : K->:                :l;pl?l:l/l;pl?l:l?l:l;pi...  KEXNFX$
+802 :                     :l;pl?l:l/l;pl?l:l?l:l;pi...  :EXNFX$
+803 :                     l;pl?l:l/l;pl?l:l?l:l;pi;...  EXNFX$
+804 : E->l                l;pl?l:l/l;pl?l:l?l:l;pi;...  EXNFX$
+805 :                     l;pl?l:l/l;pl?l:l?l:l;pi;...  lXNFX$
+806 :                     ;pl?l:l/l;pl?l:l?l:l;pi;r...  XNFX$
+807 : X->;                ;pl?l:l/l;pl?l:l?l:l;pi;r...  XNFX$
+808 :                     ;pl?l:l/l;pl?l:l?l:l;pi;r...  ;NFX$
+809 :                     pl?l:l/l;pl?l:l?l:l;pi;ri...  NFX$
+810 : N->pEXN             pl?l:l/l;pl?l:l?l:l;pi;ri...  NFX$
+811 :                     pl?l:l/l;pl?l:l?l:l;pi;ri...  pEXNFX$
+812 :                     l?l:l/l;pl?l:l?l:l;pi;ri(...  EXNFX$
+813 : E->lG               l?l:l/l;pl?l:l?l:l;pi;ri(...  EXNFX$
+814 :                     l?l:l/l;pl?l:l?l:l;pi;ri(...  lGXNFX$
+815 :                     ?l:l/l;pl?l:l?l:l;pi;ri()...  GXNFX$
+816 : G->?EKE             ?l:l/l;pl?l:l?l:l;pi;ri()...  GXNFX$
+817 :                     ?l:l/l;pl?l:l?l:l;pi;ri()...  ?EKEXNFX$
+818 :                     l:l/l;pl?l:l?l:l;pi;ri();...  EKEXNFX$
+819 : E->l                l:l/l;pl?l:l?l:l;pi;ri();...  EKEXNFX$
+820 :                     l:l/l;pl?l:l?l:l;pi;ri();...  lKEXNFX$
+821 :                     :l/l;pl?l:l?l:l;pi;ri();}...  KEXNFX$
+822 : K->:                :l/l;pl?l:l?l:l;pi;ri();}...  KEXNFX$
+823 :                     :l/l;pl?l:l?l:l;pi;ri();}...  :EXNFX$
+824 :                     l/l;pl?l:l?l:l;pi;ri();};...  EXNFX$
+825 : E->lG               l/l;pl?l:l?l:l;pi;ri();};...  EXNFX$
+826 :                     l/l;pl?l:l?l:l;pi;ri();};...  lGXNFX$
+827 :                     /l;pl?l:l?l:l;pi;ri();};$     GXNFX$
+828 : G->/E               /l;pl?l:l?l:l;pi;ri();};$     GXNFX$
+829 :                     /l;pl?l:l?l:l;pi;ri();};$     /EXNFX$
+830 :                     l;pl?l:l?l:l;pi;ri();};$      EXNFX$
+831 : E->l                l;pl?l:l?l:l;pi;ri();};$      EXNFX$
+832 :                     l;pl?l:l?l:l;pi;ri();};$      lXNFX$
+833 :                     ;pl?l:l?l:l;pi;ri();};$       XNFX$
+834 : X->;                ;pl?l:l?l:l;pi;ri();};$       XNFX$
+835 :                     ;pl?l:l?l:l;pi;ri();};$       ;NFX$
+836 :                     pl?l:l?l:l;pi;ri();};$        NFX$
+837 : N->pEXN             pl?l:l?l:l;pi;ri();};$        NFX$
+838 :                     pl?l:l?l:l;pi;ri();};$        pEXNFX$
+839 :                     l?l:l?l:l;pi;ri();};$         EXNFX$
+840 : E->lG               l?l:l?l:l;pi;ri();};$         EXNFX$
+841 :                     l?l:l?l:l;pi;ri();};$         lGXNFX$
+842 :                     ?l:l?l:l;pi;ri();};$          GXNFX$
+843 : G->?EKE             ?l:l?l:l;pi;ri();};$          GXNFX$
+844 :                     ?l:l?l:l;pi;ri();};$          ?EKEXNFX$
+845 :                     l:l?l:l;pi;ri();};$           EKEXNFX$
+846 : E->l                l:l?l:l;pi;ri();};$           EKEXNFX$
+847 :                     l:l?l:l;pi;ri();};$           lKEXNFX$
+848 :                     :l?l:l;pi;ri();};$            KEXNFX$
+849 : K->:                :l?l:l;pi;ri();};$            KEXNFX$
+850 :                     :l?l:l;pi;ri();};$            :EXNFX$
+851 :                     l?l:l;pi;ri();};$             EXNFX$
+852 : E->lG               l?l:l;pi;ri();};$             EXNFX$
+853 :                     l?l:l;pi;ri();};$             lGXNFX$
+854 :                     ?l:l;pi;ri();};$              GXNFX$
+855 : G->?EKE             ?l:l;pi;ri();};$              GXNFX$
+856 :                     ?l:l;pi;ri();};$              ?EKEXNFX$
+857 :                     l:l;pi;ri();};$               EKEXNFX$
+858 : E->l                l:l;pi;ri();};$               EKEXNFX$
+859 :                     l:l;pi;ri();};$               lKEXNFX$
+860 :                     :l;pi;ri();};$                KEXNFX$
+861 : K->:                :l;pi;ri();};$                KEXNFX$
+862 :                     :l;pi;ri();};$                :EXNFX$
+863 :                     l;pi;ri();};$                 EXNFX$
+864 : E->l                l;pi;ri();};$                 EXNFX$
+865 :                     l;pi;ri();};$                 lXNFX$
+866 :                     ;pi;ri();};$                  XNFX$
+867 : X->;                ;pi;ri();};$                  XNFX$
+868 :                     ;pi;ri();};$                  ;NFX$
+869 :                     pi;ri();};$                   NFX$
+870 : N->pEXN             pi;ri();};$                   NFX$
+871 :                     pi;ri();};$                   pEXNFX$
+872 :                     i;ri();};$                    EXNFX$
+873 : E->i                i;ri();};$                    EXNFX$
+874 :                     i;ri();};$                    iXNFX$
+875 :                     ;ri();};$                     XNFX$
+876 : X->;                ;ri();};$                     XNFX$
+877 :                     ;ri();};$                     ;NFX$
+878 :                     ri();};$                      NFX$
+879 : N->rEX              ri();};$                      NFX$
+880 :                     ri();};$                      rEXFX$
+881 :                     i();};$                       EXFX$
+882 : E->iC               i();};$                       EXFX$
+883 :                     i();};$                       iCXFX$
+884 :                     ();};$                        CXFX$
+885 : C->(R               ();};$                        CXFX$
+886 : SAVESTATE: 4        ();};$                        CXFX$
+887 :                     ();};$                        (RXFX$
+888 :                     );};$                         RXFX$
+889 : R->)                );};$                         RXFX$
+890 :                     );};$                         )XFX$
+891 :                     ;};$                          XFX$
+892 : X->;                ;};$                          XFX$
+893 :                     ;};$                          ;FX$
+894 :                     };$                           FX$
+895 : F->}                };$                           FX$
+896 :                     };$                           }X$
+897 :                     ;$                            X$
+898 : X->;                ;$                            X$
+899 :                     ;$                            ;$
+900 :                     $                             $
+901 : LENTA_END           $                             $
+ДЕРЕВО РАЗБОРА (правила в порядке обхода)
+S->tHS [4]
+  H->fIPB [0]
+    I->i [0]
+    P->(R [1]
+      R->) [0]
+    B->{NFX [0]
+      N->rEX [4]
+        E->l [7]
+        X->; [0]
+      F->} [0]
+      X->; [0]
+  S->tHS [4]
+    H->fIPB [0]
+      I->i [0]
+      P->(TIQ [0]
+        T->t [0]
+        I->i [0]
+        Q->) [1]
+      B->{NFX [0]
+        N->rEX [4]
+          E->iG [4]
+            G->*E [2]
+              E->i [5]
+          X->; [0]
+        F->} [0]
+        X->; [0]
+    S->sHS [5]
+      H->fIPB [0]
+        I->i [0]
+        P->(TIQ [0]
+          T->t [0]
+          I->i [0]
+          Q->,TIQ [0]
+            T->s [1]
+            I->i [0]
+            Q->) [1]
+        B->{NFX [0]
+          N->rEX [4]
+            E->iG [4]
+              G->?EKE [5]
+                E->i [5]
+                K->: [0]
+                E->c [9]
+            X->; [0]
+          F->} [0]
+          X->; [0]
+      S->mB [0]
+        B->{NFX [0]
+          N->dTIXN [0]
+            T->t [0]
+            I->i [0]
+            X->; [0]
+            N->dTIXN [0]
+              T->t [0]
+              I->i [0]
+              X->; [0]
+              N->dTIXN [0]
+                T->s [1]
+                I->i [0]
+                X->; [0]
+                N->dTIXN [0]
+                  T->s [1]
+                  I->i [0]
+                  X->; [0]
+                  N->dTIXN [0]
+                    T->s [1]
+                    I->i [0]
+                    X->; [0]
+                    N->wIXN [1]
+                      I->i [0]
+                      X->; [0]
+                      N->wIXN [1]
+                        I->i [0]
+                        X->; [0]
+                        N->wIXN [1]
+                          I->i [0]
+                          X->; [0]
+                          N->iDEXN [3]
+                            D->= [0]
+                            E->iG [4]
+                              G->+E [0]
+                                E->l [7]
+                            X->; [0]
+                            N->pEXN [2]
+                              E->i [5]
+                              X->; [0]
+                              N->pEXN [2]
+                                E->iG [4]
+                                  G->-E [1]
+                                    E->l [7]
+                                X->; [0]
+                                N->pEXN [2]
+                                  E->lG [6]
+                                    G->+E [0]
+                                      E->lG [6]
+                                        G->*E [2]
+                                          E->l [7]
+                                  X->; [0]
+                                  N->pEXN [2]
+                                    E->(ERG [10]
+                                      E->lG [6]
+                                        G->+E [0]
+                                          E->l [7]
+                                      R->) [0]
+                                      G->*E [2]
+                                        E->l [7]
+                                    X->; [0]
+                                    N->pEXN [2]
+                                      E->-LG [0]
+                                        L->l [0]
+                                        G->/E [3]
+                                          E->l [7]
+                                      X->; [0]
+                                      N->pEXN [2]
+                                        E->-LG [0]
+                                          L->l [0]
+                                          G->%E [4]
+                                            E->l [7]
+                                        X->; [0]
+                                        N->pEXN [2]
+                                          E->lG [6]
+                                            G->+E [0]
+                                              E->l [7]
+                                          X->; [0]
+                                          N->pEXN [2]
+                                            E->-L [1]
+                                              L->l [0]
+                                            X->; [0]
+                                            N->pEXN [2]
+                                              E->-L [1]
+                                                L->l [0]
+                                              X->; [0]
+                                              N->iDEXN [3]
+                                                D->= [0]
+                                                E->iC [3]
+                                                  C->(EJ [1]
+                                                    E->l [7]
+                                                    J->,EJ [0]
+                                                      E->i [5]
+                                                      J->) [1]
+                                                X->; [0]
+                                                N->pEXN [2]
+                                                  E->i [5]
+                                                  X->; [0]
+                                                  N->pEXN [2]
+                                                    E->iC [3]
+                                                      C->(EJ [1]
+                                                        E->l [7]
+                                                        J->,EJ [0]
+                                                          E->i [5]
+                                                          J->) [1]
+                                                    X->; [0]
+                                                    N->pEXN [2]
+                                                      E->iC [3]
+                                                        C->(EJ [1]
+                                                          E->c [9]
+                                                          J->,EJ [0]
+                                                            E->c [9]
+                                                            J->) [1]
+                                                      X->; [0]
+                                                      N->pEXN [2]
+                                                        E->iC [3]
+                                                          C->(EJ [1]
+                                                            E->i [5]
+                                                            J->,EJ [0]
+                                                              E->i [5]
+                                                              J->) [1]
+                                                        X->; [0]
+                                                        N->pEXN [2]
+                                                          E->iC [3]
+                                                            C->(EJ [1]
+                                                              E->c [9]
+                                                              J->,EJ [0]
+                                                                E->i [5]
+                                                                J->) [1]
+                                                          X->; [0]
+                                                          N->pEXN [2]
+                                                            E->iCG [2]
+                                                              C->(EJ [1]
+                                                                E->l [7]
+                                                                J->) [1]
+                                                              G->+E [0]
+                                                                E->iC [3]
+                                                                  C->(EJ [1]
+                                                                    E->l [7]
+                                                                    J->,EJ [0]
+                                                                      E->l [7]
+                                                                      J->) [1]
+                                                            X->; [0]
+                                                            N->pEXN [2]
+                                                              E->lG [6]
+                                                                G->?EKE [5]
+                                                                  E->lG [6]
+                                                                    G->/E [3]
+                                                                      E->l [7]
+                                                                  K->: [0]
+                                                                  E->l [7]
+                                                              X->; [0]
+                                                              N->pEXN [2]
+                                                                E->lG [6]
+                                                                  G->?EKE [5]
+                                                                    E->l [7]
+                                                                    K->: [0]
+                                                                    E->lG [6]
+                                                                      G->/E [3]
+                                                                        E->l [7]
+                                                                X->; [0]
+                                                                N->pEXN [2]
+                                                                  E->lG [6]
+                                                                    G->?EKE [5]
+                                                                      E->l [7]
+                                                                      K->: [0]
+                                                                      E->lG [6]
+                                                                        G->?EKE [5]
+                                                                          E->l [7]
+                                                                          K->: [0]
+                                                                          E->l [7]
+                                                                  X->; [0]
+                                                                  N->pEXN [2]
+                                                                    E->i [5]
+                                                                    X->; [0]
+                                                                    N->rEX [4]
+                                                                      E->iC [3]
+                                                                        C->(R [0]
+                                                                          R->) [0]
+                                                                      X->; [0]
+          F->} [0]
+          X->; [0]

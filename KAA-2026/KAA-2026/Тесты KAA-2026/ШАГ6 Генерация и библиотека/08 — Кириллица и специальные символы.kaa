@@ -1,0 +1,10 @@
+main {
+    declare string s;
+    read s;
+    print s;
+    print 'ß';
+    print '|';
+    print '\';
+    print '"';
+    return 0;
+};

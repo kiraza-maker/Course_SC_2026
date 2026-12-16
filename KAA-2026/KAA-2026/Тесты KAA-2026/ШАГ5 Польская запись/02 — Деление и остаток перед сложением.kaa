@@ -1,0 +1,4 @@
+main {
+    print 12/3 + 17%5;
+    return 0;
+};

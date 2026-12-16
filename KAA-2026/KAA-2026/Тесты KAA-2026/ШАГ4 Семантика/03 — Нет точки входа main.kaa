@@ -1,0 +1,1 @@
+integer function sq(integer x) { return x*x; };

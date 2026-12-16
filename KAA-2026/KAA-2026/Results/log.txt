@@ -1,0 +1,88 @@
+---- Протокол ------ 16.12.2026 05:01:43 -----------------
+---- Параметры ------
+-log: log.txt
+-out: out.txt
+-in: control.kaa
+-js: program.js
+---- Исходные данные ------
+Количество символов: 807
+Проигнорировано    : 0
+Количество строк   : 43
+
+---- Лексический анализ ----
+---- Таблица лексем ------
+01 tfi(){rl;};
+03 tfi(ti){
+04 rivi;
+05 };
+07 tfi(ti,ti){
+08 ri?i:l;
+09 };
+11 m{
+12 dti;
+13 dti;
+14 dti;
+15 dti;
+16 dti;
+17 wi;
+18 wi;
+19 wi;
+20 i=ivl;
+21 pi;
+22 pivl;
+23 plvlvl;
+24 p(lvl)vl;
+25 pvlvl;
+26 pvlvl;
+27 plvl;
+28 pvl;
+29 pvl;
+30 i=i(l,i);
+31 pi;
+32 pi(l,i);
+33 pi(l,l);
+34 pi(i,i);
+35 pi(l,i);
+36 pi(l)vi(l,l);
+37 pl?lvl:l;
+38 pl?l:lvl;
+39 pl?l:l?l:l;
+40 pi;
+41 ri();
+42 };
+---- Таблица идентификаторов ------
+   N | id           | тип данных | вид (V,F,P,L) | первое вхождение в ТЛ | значение
+   0 | zero         | INTEGER    | F             |                     2 | -
+   1 | L0           | INTEGER    | L             |                     7 | 0
+   2 | sq           | INTEGER    | F             |                    13 | -
+   3 | sq.n         | INTEGER    | P             |                    16 | -
+   4 | pick         | STRING     | F             |                    28 | -
+   5 | pick.n       | INTEGER    | P             |                    31 | -
+   6 | pick.s       | STRING     | P             |                    34 | -
+   7 | L1           | STRING     | L             |                    42 | 'N'
+   8 | main         | INTEGER    | F             |                    46 | -
+   9 | main.n       | INTEGER    | V             |                    50 | -
+  10 | main.total   | INTEGER    | V             |                    54 | -
+  11 | main.name    | STRING     | V             |                    58 | -
+  12 | main.pref    | STRING     | V             |                    62 | -
+  13 | main.msg     | STRING     | V             |                    66 | -
+  14 | L2           | INTEGER    | L             |                    81 | 2
+  15 | L3           | INTEGER    | L             |                    94 | 3
+  16 | L4           | INTEGER    | L             |                    96 | 4
+  17 | L5           | INTEGER    | L             |                   109 | -7
+  18 | L6           | INTEGER    | L             |                   120 | 8
+  19 | L7           | INTEGER    | L             |                   122 | 10
+  20 | L8           | INTEGER    | L             |                   126 | -16
+  21 | L9           | INTEGER    | L             |                   130 | -2147483648
+  22 | L10          | INTEGER    | L             |                   136 | 1
+  23 | L11          | STRING     | L             |                   155 | 'A'
+  24 | L12          | STRING     | L             |                   171 | 'b'
+  25 | L13          | INTEGER    | L             |                   196 | 7
+  26 | L14          | INTEGER    | L             |                   214 | 5
+  27 | L15          | INTEGER    | L             |                   216 | 6
+  28 | cmp          | INTEGER    | F             |                   153 | -
+  29 | pow          | INTEGER    | F             |                   182 | -
+
+Выражений обработано: 25
+Библиотека выполнения: KAA2026Lib.cjs
+Успешная трансляция. JavaScript, байт: 3061

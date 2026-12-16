@@ -1,0 +1,1 @@
+main { print 08; return 0; };

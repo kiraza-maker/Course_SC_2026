@@ -1,0 +1,12 @@
+integer function z() { return 0; };
+main {
+    print 2+3*4;
+    print (2+3)*4;
+    print 20-5-2;
+    print 24/3*2;
+    print pow(2,pow(2,2));
+    print cmp('A','A') ? 1/0 : -010;
+    print 0 ? 4 : 0 ? 5 : 6;
+    print z();
+    return 0;
+};
